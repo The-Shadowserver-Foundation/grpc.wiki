@@ -1,4 +1,4 @@
 
-This page lists the Shadowserver [gRPC](https://grpc.io) services.
+Shadowserver [gRPC](https://grpc.io) services.
 
-* [DeviceId](DeviceId)   
+gRPC services can be accessed from any environment and support a number of programming languages.
